@@ -1,0 +1,10 @@
+{
+  "name": "amer-karim-spaced-repetition",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Spaced repetition by Amer Karim: when each flashcard comes back, from the ease factor and the answer you gave, with the due date and what is due today",
+  "type": "commonjs",
+  "scripts": { "test": "node --test" },
+  "license": "MIT",
+  "author": "Amer Karim"
+}
